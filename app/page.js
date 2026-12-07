@@ -55,6 +55,14 @@ export default function Home() {
         <a href={SITE}>visit ecoleglobale.com</a>
       </div>
 
+      {/* Close the no-JS menu on outside click or Esc (tiny inline script, no framework code) */}
+      <script
+        dangerouslySetInnerHTML={{
+          __html:
+            "document.addEventListener('click',function(e){var m=document.querySelector('.menu');if(m&&m.open&&!m.contains(e.target))m.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.menu');if(m&&m.open){m.open=false;m.querySelector('summary').focus()}}});",
+        }}
+      />
+
       <header className="site-header">
         {/* Menu works without JavaScript */}
         <details className="menu">

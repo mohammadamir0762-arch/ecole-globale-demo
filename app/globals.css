@@ -139,3 +139,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #e0a3ad; outline-off
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .hero-img { object-position: center 30%; }
+
+/* Bigger tap targets for text links on phones */
+.card-body a, .center a { display: inline-block; padding: .5rem 0; }
+/* Keep section titles visible below the sticky header when jumping to them */
+[id] { scroll-margin-top: 90px; }
